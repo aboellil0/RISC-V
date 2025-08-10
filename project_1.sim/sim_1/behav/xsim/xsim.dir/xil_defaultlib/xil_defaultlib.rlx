@@ -1,0 +1,23 @@
+0.6
+2018.2
+Jun 14 2018
+20:41:02
+D:/ITI/Risc-v/code/project_1/project_1.sim/sim_1/behav/xsim/glbl.v,1529022455,verilog,,,,glbl,,,,,,,,
+D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/2_1_mux.v,1753806737,verilog,,D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/PCPlus4.v,,two_1_mux,,,,,,,,
+D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/PCPlus4.v,1753807004,verilog,,D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/PCTarget.v,,PCPlus4,,,,,,,,
+D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/PCTarget.v,1753806992,verilog,,D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/RISC_V.v,,PCTarget,,,,,,,,
+D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/RISC_V.v,1753718656,verilog,,D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/alu.v,,RISC_V,,,,,,,,
+D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/alu.v,1753718598,verilog,,D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/control_unit.v,,alu,,,,,,,,
+D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/control_unit.v,1753769691,verilog,,D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/data_memory.v,,ALU_Decoder;control_unit;main_decoder,,,,,,,,
+D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/data_memory.v,1753558903,verilog,,D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/extend.v,,data_memory,,,,,,,,
+D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/data_memory_tb.v,1753641050,verilog,,,,data_memory_tb,,,,,,,,
+D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/extend.v,1753694402,verilog,,D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/insruction_memory.v,,extend,,,,,,,,
+D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/insruction_memory.v,1753697372,verilog,,D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/pc_pcnext.v,,instruction_memory,,,,,,,,
+D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/insruction_memory_tb.v,1753646542,verilog,,,,insruction_memory_tb,,,,,,,,
+D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/pc_pcnext.v,1753640759,verilog,,D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/register_file.v,,pc_pcnext,,,,,,,,
+D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/register_file.v,1753640986,verilog,,D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/three_1_mux.v,,register_file,,,,,,,,
+D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/register_file_tb.v,1753641132,verilog,,,,register_file_tb,,,,,,,,
+D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/risc_v_tb.v,1753718093,verilog,,,,RISC_V_tb,,,,,,,,
+D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/three_1_mux.v,1753696122,verilog,,D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/risc_v_tb.v,,three_1_mux,,,,,,,,
+D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/three_1_mux_tb.v,1753641152,verilog,,,,three_1_mux_tb,,,,,,,,
+D:/ITI/Risc-v/code/project_1/project_1.srcs/sources_1/new/two_1_mux_tb.v,1753641179,verilog,,,,two_1_mux_tb,,,,,,,,
